@@ -54,7 +54,7 @@ circle.addEntry({
 });
 ```
 
-The call `start` to start the animation.
+Call the `start()` method to begin the animation.
 
 ```javascript
 circle.start(33); // 33 is the interval(ms) between each update
@@ -84,7 +84,7 @@ var circle = new ProgressCircle({
 
 circle.addEntry({
     fillColor: 'rgba(255, 255, 0, 0.5)',
-    outlineColor: 'rgba(255, 255, 255, 0.5)' // (Optional)
+    outlineColor: 'rgba(255, 255, 255, 0.5)', // (Optional)
     progressListener: function() {return p1;},
     infoListener: function() {return text1;},// (Optional)
 });
